@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labour — National Statistics Office of Aldoria</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="masthead-inner">
+<div class="mark" aria-hidden="true">A</div>
+<div><h1>National Statistics Office of Aldoria</h1><p class="tagline">Official statistics for the Republic of Aldoria</p></div>
+<div class="year-box"><label for="year-picker">Year</label><select id="year-picker"></select></div>
+</div></header>
+<nav class="topnav" aria-label="Main navigation"><ul>
+<li><a href="index.html">Home</a></li><li><a href="economy.html">Economy</a></li><li><a href="population.html">Population</a></li><li><a href="labour.html" aria-current="page">Labour</a></li><li><a href="prices.html">Prices</a></li><li><a href="health.html">Health</a></li><li><a href="education.html">Education</a></li><li><a href="regions.html">Regions</a></li><li><a href="releases.html">Releases</a></li><li><a href="methodology.html">Methodology</a></li>
+</ul></nav>
+<main class="wrap">
+<p class="kicker">Labour · <span data-year-label>2025</span></p>
+<h1 style="font-size:32px">Unemployment at 4.6% — the lowest in seven years</h1>
+<p class="lede">4.28 million people were in work in 2025, up from 3.94 million in 2019. Unemployment peaked at 8.4% in 2020 and has fallen every year since. The median full-time wage reached 4,205 aldor a month — up 23% on 2019, while consumer prices rose 21% over the same years.</p>
+<section class="kpis" aria-label="Key figures">
+<div class="kpi hot" data-kpi="unemployment"><div class="kpi-label">Unemployment rate</div><div class="kpi-value">4.6</div><div class="kpi-unit">% of the labour force, aged 15–64</div><div class="kpi-change">−0.3 points on 2024</div></div>
+<div class="kpi" data-kpi="employment"><div class="kpi-label">People in work</div><div class="kpi-value">4.28</div><div class="kpi-unit">million people</div><div class="kpi-change">+1.2% on 2024</div></div>
+<div class="kpi" data-kpi="medianWage"><div class="kpi-label">Median monthly wage</div><div class="kpi-value">4,205</div><div class="kpi-unit">ALD, gross, full-time employees</div><div class="kpi-change">+2.9% on 2024</div></div>
+</section>
+<div class="grid2">
+<section class="panel"><h2>Unemployment, 2019–2025</h2><p class="sub">% of the labour force. Source: NSOA, Labour Force Survey, quarterly.</p><div data-chart="line" data-series="unemployment"></div></section>
+<section class="panel"><h2>Who works where</h2><p class="sub">Share of all people in work, 2025. Source: NSOA, Labour Force Survey.</p><div data-chart="donut"></div></section>
+</div>
+<section class="panel">
+<h2>Labour market by year</h2>
+<table class="sortable"><caption>Unemployment, employment and wages, 2019–2025</caption>
+<thead><tr><th>Year</th><th class="num">Unemployment (%)</th><th class="num">In work (million)</th><th class="num">Median wage (ALD/month)</th></tr></thead>
+<tbody>
+<tr><td>2019</td><td class="num">7.1</td><td class="num">3.94</td><td class="num">3,412</td></tr>
+<tr><td>2020</td><td class="num">8.4</td><td class="num">3.86</td><td class="num">3,478</td></tr>
+<tr><td>2021</td><td class="num">7.8</td><td class="num">3.95</td><td class="num">3,615</td></tr>
+<tr><td>2022</td><td class="num">6.3</td><td class="num">4.08</td><td class="num">3,790</td></tr>
+<tr><td>2023</td><td class="num">5.4</td><td class="num">4.17</td><td class="num">3,962</td></tr>
+<tr><td>2024</td><td class="num">4.9</td><td class="num">4.23</td><td class="num">4,088</td></tr>
+<tr><td>2025</td><td class="num">4.6</td><td class="num">4.28</td><td class="num">4,205</td></tr>
+</tbody></table>
+<p>Click any column heading to sort the table. Sources: NSOA, Labour Force Survey (quarterly) and Earnings Survey (annual).</p>
+</section>
+<p class="source-note">Source: National Statistics Office of Aldoria, Labour Force Survey and Earnings Survey. Figures for the fictional Republic of Aldoria. Next release: Labour Force Survey, October 2026, 16 December 2026.</p>
+</main>
+<footer class="site"><div class="wrap"><strong>National Statistics Office of Aldoria</strong> · 14 Ledger Square, Kestrel City · All figures describe the fictional Republic of Aldoria.</div></footer>
+</body>
+</html>

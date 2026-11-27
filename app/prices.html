@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prices — National Statistics Office of Aldoria</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="masthead-inner">
+<div class="mark" aria-hidden="true">A</div>
+<div><h1>National Statistics Office of Aldoria</h1><p class="tagline">Official statistics for the Republic of Aldoria</p></div>
+<div class="year-box"><label for="year-picker">Year</label><select id="year-picker"></select></div>
+</div></header>
+<nav class="topnav" aria-label="Main navigation"><ul>
+<li><a href="index.html">Home</a></li><li><a href="economy.html">Economy</a></li><li><a href="population.html">Population</a></li><li><a href="labour.html">Labour</a></li><li><a href="prices.html" aria-current="page">Prices</a></li><li><a href="health.html">Health</a></li><li><a href="education.html">Education</a></li><li><a href="regions.html">Regions</a></li><li><a href="releases.html">Releases</a></li><li><a href="methodology.html">Methodology</a></li>
+</ul></nav>
+<main class="wrap">
+<p class="kicker">Prices · <span data-year-label>2025</span></p>
+<h1 style="font-size:32px">Prices rose 2.3% in 2025</h1>
+<p class="lede">Consumer prices stood at 121.4 in 2025 on an index where 2019 equals 100 — so a basket that cost 100 aldor in 2019 cost 121.40 aldor in 2025. The sharpest rises came in 2022 and 2023, when inflation ran above 5%; it has been back under 2.5% for the last two years.</p>
+<section class="kpis" aria-label="Key figures">
+<div class="kpi hot" data-kpi="inflation"><div class="kpi-label">Inflation</div><div class="kpi-value">2.3</div><div class="kpi-unit">% change in CPI on a year earlier</div><div class="kpi-change">−0.1 points on 2024</div></div>
+<div class="kpi" data-kpi="cpi"><div class="kpi-label">Consumer prices index</div><div class="kpi-value">121.4</div><div class="kpi-unit">index, 2019 = 100</div><div class="kpi-change">+2.3% on 2024</div></div>
+<div class="kpi"><div class="kpi-label">Highest inflation in the series</div><div class="kpi-value">5.4%</div><div class="kpi-unit">in 2022</div><div class="kpi-change">Driven by fuel and food that year</div></div>
+</section>
+<div class="grid2">
+<section class="panel"><h2>Inflation by year</h2><p class="sub">% change in the CPI on a year earlier. Source: NSOA, Consumer Prices, monthly.</p><div data-chart="bar" data-series="inflation"></div></section>
+<section class="panel"><h2>The price level</h2><p class="sub">Consumer prices index, 2019 = 100. Source: NSOA, Consumer Prices, monthly.</p><div data-chart="line" data-series="cpi"></div></section>
+</div>
+<section class="panel">
+<h2>What things cost in 2025</h2>
+<p class="sub">Average prices from the basket the CPI tracks, collected in shops across all six regions each month.</p>
+<table class="sortable"><caption>Average prices, 2025</caption>
+<thead><tr><th>Item</th><th class="num">Price (ALD)</th></tr></thead>
+<tbody>
+<tr><td>Loaf of rye bread, 800 g</td><td class="num">2.40</td></tr>
+<tr><td>Litre of milk</td><td class="num">1.15</td></tr>
+<tr><td>Dozen eggs</td><td class="num">3.85</td></tr>
+<tr><td>Kilo of potatoes</td><td class="num">0.95</td></tr>
+<tr><td>Kilo of apples</td><td class="num">2.60</td></tr>
+<tr><td>Monthly bus pass, Kestrel City</td><td class="num">48.00</td></tr>
+<tr><td>Litre of petrol</td><td class="num">1.72</td></tr>
+<tr><td>Cinema ticket</td><td class="num">11.50</td></tr>
+</tbody></table>
+<p>Click any column heading to sort the table. Source: NSOA, Consumer Prices, monthly price collection, 2025.</p>
+</section>
+<p class="source-note">Source: National Statistics Office of Aldoria, Consumer Prices. Figures for the fictional Republic of Aldoria. Next release: Consumer prices, November 2026, 9 December 2026.</p>
+</main>
+<footer class="site"><div class="wrap"><strong>National Statistics Office of Aldoria</strong> · 14 Ledger Square, Kestrel City · All figures describe the fictional Republic of Aldoria.</div></footer>
+</body>
+</html>

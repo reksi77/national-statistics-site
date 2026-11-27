@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — National Statistics Office of Aldoria</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="masthead-inner">
+<div class="mark" aria-hidden="true">A</div>
+<div><h1>National Statistics Office of Aldoria</h1><p class="tagline">Official statistics for the Republic of Aldoria</p></div>
+<div class="year-box"><label for="year-picker">Year</label><select id="year-picker"></select></div>
+</div></header>
+<nav class="topnav" aria-label="Main navigation"><ul>
+<li><a href="index.html">Home</a></li><li><a href="economy.html" aria-current="page">Economy</a></li><li><a href="population.html">Population</a></li><li><a href="labour.html">Labour</a></li><li><a href="prices.html">Prices</a></li><li><a href="health.html">Health</a></li><li><a href="education.html">Education</a></li><li><a href="regions.html">Regions</a></li><li><a href="releases.html">Releases</a></li><li><a href="methodology.html">Methodology</a></li>
+</ul></nav>
+<main class="wrap">
+<p class="kicker">Economy · <span data-year-label>2025</span></p>
+<h1 style="font-size:32px">The economy grew 3.7% in 2025</h1>
+<p class="lede">Aldoria's economy was worth 518.3 billion aldor in 2025 — 59,506 aldor for every person in the country. Growth has stayed positive every year since 2019, quickest in 2022 when the economy grew 6.1% as the port of Portmere reopened its second container terminal.</p>
+<section class="kpis" aria-label="Key figures">
+<div class="kpi hot" data-kpi="gdp"><div class="kpi-label">GDP</div><div class="kpi-value">518.3</div><div class="kpi-unit">billion ALD, current prices</div><div class="kpi-change">+3.7% on 2024</div></div>
+<div class="kpi" data-kpi="gdpGrowth"><div class="kpi-label">GDP growth</div><div class="kpi-value">3.7</div><div class="kpi-unit">% change on previous year, volume</div><div class="kpi-change">−0.1 points on 2024</div></div>
+<div class="kpi"><div class="kpi-label">GDP per head</div><div class="kpi-value"><span data-gdp-head>59,506 ALD</span></div><div class="kpi-unit">aldor per person</div><div class="kpi-change">Computed from GDP and population</div></div>
+</section>
+<div class="grid2">
+<section class="panel"><h2>GDP, 2019–2025</h2><p class="sub">Billion ALD, current prices. Source: NSOA, National Accounts, September 2025 release.</p><div data-chart="line" data-series="gdp"></div></section>
+<section class="panel"><h2>Growth by year</h2><p class="sub">% change on the previous year, volume. Source: NSOA, National Accounts.</p><div data-chart="bar" data-series="gdpGrowth"></div></section>
+</div>
+<section class="panel">
+<h2>Trade in goods</h2>
+<p class="sub">Exports and imports, billion ALD. Aldoria bought slightly more than it sold in every year of the series — the trade balance in <span data-year-label>2025</span> was <strong data-trade-balance>−3.2 billion ALD</strong>.</p>
+<table class="sortable"><caption>Trade in goods, 2019–2025</caption>
+<thead><tr><th>Year</th><th class="num">Exports (bn ALD)</th><th class="num">Imports (bn ALD)</th><th class="num">Balance (bn ALD)</th></tr></thead>
+<tbody>
+<tr><td>2019</td><td class="num">96.4</td><td class="num">101.2</td><td class="num">−4.8</td></tr>
+<tr><td>2020</td><td class="num">88.7</td><td class="num">94.5</td><td class="num">−5.8</td></tr>
+<tr><td>2021</td><td class="num">101.3</td><td class="num">106.9</td><td class="num">−5.6</td></tr>
+<tr><td>2022</td><td class="num">112.8</td><td class="num">117.6</td><td class="num">−4.8</td></tr>
+<tr><td>2023</td><td class="num">118.4</td><td class="num">122.9</td><td class="num">−4.5</td></tr>
+<tr><td>2024</td><td class="num">123.1</td><td class="num">127.4</td><td class="num">−4.3</td></tr>
+<tr><td>2025</td><td class="num">128.7</td><td class="num">131.9</td><td class="num">−3.2</td></tr>
+</tbody></table>
+<p>Click any column heading to sort the table. Source: NSOA, Trade in Goods, monthly.</p>
+</section>
+<p class="source-note">Source: National Statistics Office of Aldoria, National Accounts (September 2025 release) and Trade in Goods. Figures for the fictional Republic of Aldoria. Next release: National accounts, fourth quarter 2026, 13 January 2027.</p>
+</main>
+<footer class="site"><div class="wrap"><strong>National Statistics Office of Aldoria</strong> · 14 Ledger Square, Kestrel City · All figures describe the fictional Republic of Aldoria.</div></footer>
+</body>
+</html>

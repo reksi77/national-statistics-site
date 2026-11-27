@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regions — National Statistics Office of Aldoria</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="masthead-inner">
+<div class="mark" aria-hidden="true">A</div>
+<div><h1>National Statistics Office of Aldoria</h1><p class="tagline">Official statistics for the Republic of Aldoria</p></div>
+<div class="year-box"><label for="year-picker">Year</label><select id="year-picker"></select></div>
+</div></header>
+<nav class="topnav" aria-label="Main navigation"><ul>
+<li><a href="index.html">Home</a></li><li><a href="economy.html">Economy</a></li><li><a href="population.html">Population</a></li><li><a href="labour.html">Labour</a></li><li><a href="prices.html">Prices</a></li><li><a href="health.html">Health</a></li><li><a href="education.html">Education</a></li><li><a href="regions.html" aria-current="page">Regions</a></li><li><a href="releases.html">Releases</a></li><li><a href="methodology.html">Methodology</a></li>
+</ul></nav>
+<main class="wrap">
+<p class="kicker">Regions · 2025</p>
+<h1 style="font-size:32px">Six regions, one Aldoria</h1>
+<p class="lede">Northvale is the biggest region on both counts — 2.31 million people and 138.2 billion aldor of output — while the Isles of Tarn are the smallest, with 0.80 million people. Regional populations add to the national total of 8.71 million, and regional GDP adds to 518.3 billion aldor. Unemployment runs from 4.1% in Northvale to 5.6% in the Isles of Tarn.</p>
+<section class="panel">
+<h2>Population by region, 2025</h2>
+<p class="sub">Million people. Source: NSOA, Population Register.</p>
+<div data-chart="regions"></div>
+</section>
+<div class="filter-row"><label for="region-filter"><strong>Show region:</strong></label>
+<select id="region-filter">
+<option value="all">All six regions</option>
+<option value="Northvale">Northvale</option>
+<option value="Eastmere">Eastmere</option>
+<option value="Southridge">Southridge</option>
+<option value="Westford">Westford</option>
+<option value="Central Aldoria">Central Aldoria</option>
+<option value="Isles of Tarn">Isles of Tarn</option>
+</select></div>
+<div class="region-grid">
+<div class="region-card" data-region="Northvale"><h3>Northvale</h3><div class="big">2.31m people</div><p>GDP 138.2 bn ALD · unemployment 4.1% · capital Kestrel City</p><p>The capital region: government, finance and the university quarter.</p></div>
+<div class="region-card" data-region="Eastmere"><h3>Eastmere</h3><div class="big">1.84m people</div><p>GDP 104.6 bn ALD · unemployment 4.8% · capital Portmere</p><p>The port region: shipping, fish processing and the ferry yards.</p></div>
+<div class="region-card" data-region="Southridge"><h3>Southridge</h3><div class="big">1.52m people</div><p>GDP 82.4 bn ALD · unemployment 4.4% · capital Halford</p><p>Grain plains and orchards; the breadbasket of Aldoria.</p></div>
+<div class="region-card" data-region="Westford"><h3>Westford</h3><div class="big">1.18m people</div><p>GDP 71.9 bn ALD · unemployment 5.2% · capital Dunmere</p><p>Timber, quarries and the hill farms of the west.</p></div>
+<div class="region-card" data-region="Central Aldoria"><h3>Central Aldoria</h3><div class="big">1.06m people</div><p>GDP 68.5 bn ALD · unemployment 4.9% · capital Aldor Falls</p><p>Market towns along the river Aldor.</p></div>
+<div class="region-card" data-region="Isles of Tarn"><h3>Isles of Tarn</h3><div class="big">0.80m people</div><p>GDP 52.7 bn ALD · unemployment 5.6% · capital Tarnwick</p><p>Five inhabited islands; fishing, ferries and summer visitors.</p></div>
+</div>
+<section class="panel">
+<h2>Regions compared</h2>
+<table class="sortable"><caption>Population, GDP and unemployment by region, 2025</caption>
+<thead><tr><th>Region</th><th>Capital</th><th class="num">Population (million)</th><th class="num">GDP (bn ALD)</th><th class="num">Unemployment (%)</th></tr></thead>
+<tbody>
+<tr><td>Northvale</td><td>Kestrel City</td><td class="num">2.31</td><td class="num">138.2</td><td class="num">4.1</td></tr>
+<tr><td>Eastmere</td><td>Portmere</td><td class="num">1.84</td><td class="num">104.6</td><td class="num">4.8</td></tr>
+<tr><td>Southridge</td><td>Halford</td><td class="num">1.52</td><td class="num">82.4</td><td class="num">4.4</td></tr>
+<tr><td>Westford</td><td>Dunmere</td><td class="num">1.18</td><td class="num">71.9</td><td class="num">5.2</td></tr>
+<tr><td>Central Aldoria</td><td>Aldor Falls</td><td class="num">1.06</td><td class="num">68.5</td><td class="num">4.9</td></tr>
+<tr><td>Isles of Tarn</td><td>Tarnwick</td><td class="num">0.80</td><td class="num">52.7</td><td class="num">5.6</td></tr>
+<tr><td><strong>Aldoria</strong></td><td><strong>—</strong></td><td class="num"><strong>8.71</strong></td><td class="num"><strong>518.3</strong></td><td class="num"><strong>4.6</strong></td></tr>
+</tbody></table>
+<p>Click any column heading to sort the table. Sources: NSOA, Population Register, National Accounts and Labour Force Survey, 2025.</p>
+</section>
+<p class="source-note">Source: National Statistics Office of Aldoria. Figures for the fictional Republic of Aldoria.</p>
+</main>
+<footer class="site"><div class="wrap"><strong>National Statistics Office of Aldoria</strong> · 14 Ledger Square, Kestrel City · All figures describe the fictional Republic of Aldoria.</div></footer>
+</body>
+</html>

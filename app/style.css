@@ -1,0 +1,142 @@
+/* National Statistics Office of Aldoria — one stylesheet for every page.
+   System fonts only, no network: Georgia for display headings, the system
+   sans stack for everything else. Palette: deep teal, ink navy, harvest
+   amber on warm paper. Dense grid on desktop, single column on a phone. */
+
+:root {
+  --teal: #0f4c4c;
+  --teal-dark: #0a3636;
+  --ink: #12303a;
+  --amber: #e8a33d;
+  --amber-dark: #b97e1e;
+  --paper: #f7f5ef;
+  --card: #ffffff;
+  --line: #d8d2c4;
+  --muted: #5c665e;
+  --sage: #7fa88f;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+a { color: var(--teal); }
+a:visited { color: var(--teal-dark); }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--ink); line-height: 1.2; margin: 0 0 8px; }
+p { margin: 0 0 12px; }
+
+/* Masthead: office mark, name, year picker. */
+.masthead { background: var(--teal); color: #fff; }
+.masthead-inner {
+  max-width: 1180px; margin: 0 auto; padding: 14px 20px;
+  display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+}
+.mark {
+  width: 46px; height: 46px; flex: 0 0 46px; border: 2px solid var(--amber);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, serif; font-size: 24px; font-weight: 700; color: var(--amber);
+}
+.masthead h1 { color: #fff; font-size: 24px; margin: 0; }
+.masthead .tagline { color: #cfe0d8; font-size: 13px; margin: 2px 0 0; }
+.year-box { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.year-box select {
+  font: inherit; padding: 6px 8px; border: 1px solid #fff; border-radius: 4px;
+  background: #fff; color: var(--ink);
+}
+
+/* Navigation: every topic, on every page. */
+nav.topnav { background: var(--teal-dark); }
+nav.topnav ul {
+  max-width: 1180px; margin: 0 auto; padding: 0 12px; list-style: none;
+  display: flex; flex-wrap: wrap; gap: 2px;
+}
+nav.topnav a {
+  display: block; padding: 10px 12px; color: #e6efe9; text-decoration: none;
+  font-size: 14px; font-weight: 600;
+}
+nav.topnav a:hover, nav.topnav a:focus { background: var(--teal); color: #fff; }
+nav.topnav a[aria-current="page"] { background: var(--amber); color: var(--ink); }
+
+.wrap { max-width: 1180px; margin: 0 auto; padding: 20px; }
+.lede { font-size: 18px; color: #2c463f; max-width: 860px; }
+.kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; font-weight: 700; color: var(--amber-dark); margin-bottom: 4px; }
+.source-note { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 16px; }
+
+/* KPI cards. */
+.kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 18px 0; }
+.kpi {
+  background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--teal);
+  border-radius: 6px; padding: 14px 16px;
+}
+.kpi.hot { border-top-color: var(--amber); }
+.kpi-label { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.kpi-value { font-family: Georgia, serif; font-size: 34px; font-weight: 700; color: var(--ink); margin: 4px 0 2px; }
+.kpi-unit { font-size: 13px; color: var(--muted); }
+.kpi-change { font-size: 13px; color: var(--teal); font-weight: 600; margin-top: 4px; }
+
+/* Panels and two-column layout. */
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; }
+.panel h2 { font-size: 20px; }
+.panel h3 { font-size: 17px; }
+.panel .sub { font-size: 13px; color: var(--muted); margin-top: -4px; }
+
+/* Tables: sortable, zebra rows, right-aligned numbers. */
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); }
+thead th { background: var(--teal); color: #fff; cursor: pointer; white-space: nowrap; }
+thead th:hover { background: var(--teal-dark); }
+tbody tr:nth-child(even) { background: #f2efe6; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+table caption { text-align: left; font-weight: 700; padding: 0 0 8px; }
+
+/* Releases, lists, search. */
+.release-list { list-style: none; padding: 0; margin: 0; }
+.release-list li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.release-list .date { font-size: 13px; font-weight: 700; color: var(--amber-dark); text-transform: uppercase; letter-spacing: .05em; }
+.release-list a { font-weight: 600; text-decoration: none; }
+.release-list a:hover { text-decoration: underline; }
+.search-box { width: 100%; max-width: 520px; padding: 10px 12px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+.stat-list { list-style: none; padding: 0; margin: 12px 0 0; columns: 2; column-gap: 28px; }
+.stat-list li { break-inside: avoid; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.stat-list a { font-weight: 600; text-decoration: none; }
+.stat-list .val { float: right; font-weight: 700; color: var(--teal); }
+
+/* Region cards and filter. */
+.filter-row { display: flex; align-items: center; gap: 10px; margin: 14px 0; flex-wrap: wrap; }
+.filter-row select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+.region-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 14px 0; }
+.region-card { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--amber); border-radius: 6px; padding: 14px 16px; }
+.region-card h3 { font-size: 19px; }
+.region-card .big { font-family: Georgia, serif; font-size: 26px; font-weight: 700; }
+
+/* Methodology: definitions. */
+dl.defs dt { font-weight: 700; margin-top: 12px; }
+dl.defs dd { margin: 2px 0 0; color: #2c463f; }
+
+/* Footer. */
+footer.site { background: var(--ink); color: #cfe0d8; margin-top: 28px; }
+footer.site .wrap { padding-top: 22px; padding-bottom: 22px; font-size: 14px; }
+footer.site a { color: #fff; }
+footer.site strong { color: #fff; }
+
+/* Phone layout. */
+@media (max-width: 760px) {
+  .kpis { grid-template-columns: 1fr 1fr; }
+  .grid2 { grid-template-columns: 1fr; }
+  .region-grid { grid-template-columns: 1fr; }
+  .stat-list { columns: 1; }
+  .masthead h1 { font-size: 20px; }
+  .kpi-value { font-size: 27px; }
+  .year-box { margin-left: 0; }
+  nav.topnav a { padding: 9px 9px; font-size: 13px; }
+  .wrap { padding: 14px; }
+}
+@media (max-width: 420px) {
+  .kpis { grid-template-columns: 1fr; }
+}

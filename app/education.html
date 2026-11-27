@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education — National Statistics Office of Aldoria</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="masthead-inner">
+<div class="mark" aria-hidden="true">A</div>
+<div><h1>National Statistics Office of Aldoria</h1><p class="tagline">Official statistics for the Republic of Aldoria</p></div>
+<div class="year-box"><label for="year-picker">Year</label><select id="year-picker"></select></div>
+</div></header>
+<nav class="topnav" aria-label="Main navigation"><ul>
+<li><a href="index.html">Home</a></li><li><a href="economy.html">Economy</a></li><li><a href="population.html">Population</a></li><li><a href="labour.html">Labour</a></li><li><a href="prices.html">Prices</a></li><li><a href="health.html">Health</a></li><li><a href="education.html" aria-current="page">Education</a></li><li><a href="regions.html">Regions</a></li><li><a href="releases.html">Releases</a></li><li><a href="methodology.html">Methodology</a></li>
+</ul></nav>
+<main class="wrap">
+<p class="kicker">Education · <span data-year-label>2025</span></p>
+<h1 style="font-size:32px">Six in ten young adults are in tertiary study</h1>
+<p class="lede">61.8% of Aldorians aged 18–24 were enrolled in tertiary education in 2025, up from 54.3% in 2019 — the steady rise follows the opening of the Tarnwick maritime college in 2021 and the doubling of places at Kestrel University's engineering school in 2023. Primary enrolment has stayed above 98% for the whole series and reached 99.2% in 2025.</p>
+<section class="kpis" aria-label="Key figures">
+<div class="kpi hot" data-kpi="tertiaryEnrolment"><div class="kpi-label">Tertiary enrolment</div><div class="kpi-value">61.8</div><div class="kpi-unit">% of people aged 18–24</div><div class="kpi-change">+1.1 points on 2024</div></div>
+<div class="kpi" data-kpi="primaryEnrolment"><div class="kpi-label">Primary enrolment</div><div class="kpi-value">99.2</div><div class="kpi-unit">% of children aged 6–11</div><div class="kpi-change">+0.2 points on 2024</div></div>
+<div class="kpi"><div class="kpi-label">Change since 2019</div><div class="kpi-value">+7.5 pts</div><div class="kpi-unit">of tertiary enrolment gained</div><div class="kpi-change">Primary enrolment up 1.1 points</div></div>
+</section>
+<div class="grid2">
+<section class="panel"><h2>Tertiary enrolment, 2019–2025</h2><p class="sub">% of people aged 18–24. Source: NSOA, Education Statistics, annual.</p><div data-chart="line" data-series="tertiaryEnrolment"></div></section>
+<section class="panel"><h2>Primary enrolment, 2019–2025</h2><p class="sub">% of children aged 6–11. Source: NSOA, Education Statistics, annual.</p><div data-chart="bar" data-series="primaryEnrolment"></div></section>
+</div>
+<section class="panel">
+<h2>Enrolment by year</h2>
+<table class="sortable"><caption>Enrolment rates, 2019–2025</caption>
+<thead><tr><th>Year</th><th class="num">Primary enrolment (%)</th><th class="num">Tertiary enrolment (%)</th></tr></thead>
+<tbody>
+<tr><td>2019</td><td class="num">98.1</td><td class="num">54.3</td></tr>
+<tr><td>2020</td><td class="num">98.3</td><td class="num">55.1</td></tr>
+<tr><td>2021</td><td class="num">98.5</td><td class="num">56.8</td></tr>
+<tr><td>2022</td><td class="num">98.7</td><td class="num">58.4</td></tr>
+<tr><td>2023</td><td class="num">98.9</td><td class="num">59.9</td></tr>
+<tr><td>2024</td><td class="num">99.0</td><td class="num">60.7</td></tr>
+<tr><td>2025</td><td class="num">99.2</td><td class="num">61.8</td></tr>
+</tbody></table>
+<p>Click any column heading to sort the table. Source: NSOA, Education Statistics, annual.</p>
+</section>
+<p class="source-note">Source: National Statistics Office of Aldoria, Education Statistics. Figures for the fictional Republic of Aldoria. Next release: Education statistics 2026, September 2027.</p>
+</main>
+<footer class="site"><div class="wrap"><strong>National Statistics Office of Aldoria</strong> · 14 Ledger Square, Kestrel City · All figures describe the fictional Republic of Aldoria.</div></footer>
+</body>
+</html>

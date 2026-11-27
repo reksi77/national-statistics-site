@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aldoria in Numbers — National Statistics Office of Aldoria</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="mark" aria-hidden="true">A</div>
+    <div>
+      <h1>National Statistics Office of Aldoria</h1>
+      <p class="tagline">Official statistics for the Republic of Aldoria — free for everyone, published on schedule</p>
+    </div>
+    <div class="year-box"><label for="year-picker">Year</label><select id="year-picker"></select></div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Main navigation">
+  <ul>
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="economy.html">Economy</a></li>
+    <li><a href="population.html">Population</a></li>
+    <li><a href="labour.html">Labour</a></li>
+    <li><a href="prices.html">Prices</a></li>
+    <li><a href="health.html">Health</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="regions.html">Regions</a></li>
+    <li><a href="releases.html">Releases</a></li>
+    <li><a href="methodology.html">Methodology</a></li>
+  </ul>
+</nav>
+<main class="wrap">
+  <p class="kicker">Aldoria in numbers · <span data-year-label>2025</span></p>
+  <h1 style="font-size:32px">How Aldoria is doing, in six numbers</h1>
+  <p class="lede">8.71 million people, an economy of 518.3 billion aldor, and unemployment at its lowest in seven years. Every figure on this page comes from the National Statistics Office of Aldoria, with its source and year printed beside it. Pick a year above to see any earlier year.</p>
+
+  <section class="kpis" aria-label="Key figures">
+    <div class="kpi" data-kpi="population"><div class="kpi-label">Population</div><div class="kpi-value">8.71</div><div class="kpi-unit">million people</div><div class="kpi-change">+0.5% on 2024</div></div>
+    <div class="kpi hot" data-kpi="gdp"><div class="kpi-label">Economy (GDP)</div><div class="kpi-value">518.3</div><div class="kpi-unit">billion ALD, current prices</div><div class="kpi-change">+3.7% on 2024</div></div>
+    <div class="kpi"><div class="kpi-label">GDP per head</div><div class="kpi-value"><span data-gdp-head>59,506 ALD</span></div><div class="kpi-unit">aldor per person, 2025</div><div class="kpi-change">Computed from GDP and population</div></div>
+    <div class="kpi" data-kpi="unemployment"><div class="kpi-label">Unemployment</div><div class="kpi-value">4.6</div><div class="kpi-unit">% of the labour force</div><div class="kpi-change">−0.3 points on 2024</div></div>
+    <div class="kpi" data-kpi="inflation"><div class="kpi-label">Inflation</div><div class="kpi-value">2.3</div><div class="kpi-unit">% rise in consumer prices</div><div class="kpi-change">−0.1 points on 2024</div></div>
+    <div class="kpi" data-kpi="lifeExpectancy"><div class="kpi-label">Life expectancy</div><div class="kpi-value">79.6</div><div class="kpi-unit">years at birth</div><div class="kpi-change">+0.2 years on 2024</div></div>
+  </section>
+
+  <div class="grid2">
+    <section class="panel">
+      <h2>The economy, 2019–2025</h2>
+      <p class="sub">Gross domestic product, billion ALD. Source: NSOA, National Accounts, September 2025 release.</p>
+      <div data-chart="line" data-series="gdp"></div>
+      <p>Growth never fell below 1.5% a year across the seven years, and the fastest year was 2022 at 6.1%. <a href="economy.html">Full economy page →</a></p>
+    </section>
+    <section class="panel">
+      <h2>Who works where</h2>
+      <p class="sub">Share of all people in work, 2025. Source: NSOA, Labour Force Survey.</p>
+      <div data-chart="donut"></div>
+      <p>Services employ just over two in three workers; industry and agriculture share the rest. <a href="labour.html">Full labour page →</a></p>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>Find a statistic</h2>
+    <p class="sub">Type to filter — every figure is for 2025 unless it says otherwise.</p>
+    <input class="search-box" id="stat-search" type="search" placeholder="Try “unemployment”, “bread”, “exports”… " aria-label="Search statistics">
+    <ul class="stat-list" id="stat-list">
+      <li><a href="population.html">Population</a> <span class="val">8.71 million</span></li>
+      <li><a href="economy.html">GDP</a> <span class="val">518.3 bn ALD</span></li>
+      <li><a href="economy.html">GDP per head</a> <span class="val">59,506 ALD</span></li>
+      <li><a href="labour.html">Unemployment rate</a> <span class="val">4.6%</span></li>
+      <li><a href="labour.html">People in work</a> <span class="val">4.28 million</span></li>
+      <li><a href="labour.html">Median monthly wage</a> <span class="val">4,205 ALD</span></li>
+      <li><a href="prices.html">Inflation</a> <span class="val">2.3%</span></li>
+      <li><a href="prices.html">Loaf of rye bread</a> <span class="val">2.40 ALD</span></li>
+      <li><a href="prices.html">Litre of petrol</a> <span class="val">1.72 ALD</span></li>
+      <li><a href="health.html">Life expectancy</a> <span class="val">79.6 years</span></li>
+      <li><a href="health.html">Hospital beds</a> <span class="val">44.8 per 10,000</span></li>
+      <li><a href="education.html">Tertiary enrolment</a> <span class="val">61.8%</span></li>
+      <li><a href="economy.html">Exports of goods</a> <span class="val">128.7 bn ALD</span></li>
+      <li><a href="regions.html">Largest region: Northvale</a> <span class="val">2.31 million</span></li>
+    </ul>
+    <p id="stat-empty" style="display:none">No statistic matches that search — try “population” or “wage”.</p>
+  </section>
+
+  <div class="grid2">
+    <section class="panel">
+      <h2>Latest releases</h2>
+      <ul class="release-list">
+        <li><div class="date">25 Nov 2026 · Prices</div><a href="prices.html">Consumer prices, October 2026: inflation eases to 2.1%</a></li>
+        <li><div class="date">18 Nov 2026 · Labour</div><a href="labour.html">Labour Force Survey, third quarter 2026: unemployment holds at 4.5%</a></li>
+        <li><div class="date">11 Nov 2026 · Population</div><a href="population.html">Population estimate, 1 July 2026: Aldoria passes 8.75 million</a></li>
+        <li><div class="date">28 Oct 2026 · Economy</div><a href="economy.html">National accounts, third quarter 2026: economy grows 3.4% on a year earlier</a></li>
+      </ul>
+      <p><a href="releases.html">All releases and the release calendar →</a></p>
+    </section>
+    <section class="panel">
+      <h2>How this site works</h2>
+      <p>Every number here is published by the National Statistics Office of Aldoria for the fictional Republic of Aldoria. Figures are never presented as data about any real country.</p>
+      <p>Each topic page shows one subject in full: the headline figures, a chart of the whole series, a table you can sort, and the source and method behind every number.</p>
+      <p><a href="methodology.html">Read the methodology →</a> &nbsp;·&nbsp; <a href="regions.html">Compare the six regions →</a></p>
+    </section>
+  </div>
+  <p class="source-note">Source: National Statistics Office of Aldoria (NSOA). Figures for the fictional Republic of Aldoria, 2019–2025. This site works offline: it loads no file from the network.</p>
+</main>
+<footer class="site"><div class="wrap">
+  <strong>National Statistics Office of Aldoria</strong> · 14 Ledger Square, Kestrel City · statistics@aldoria.example<br>
+  All figures on this site describe the fictional Republic of Aldoria and are published by its National Statistics Office. No figure here is a claim about any real country.
+</div></footer>
+</body>
+</html>

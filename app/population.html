@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population — National Statistics Office of Aldoria</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="masthead-inner">
+<div class="mark" aria-hidden="true">A</div>
+<div><h1>National Statistics Office of Aldoria</h1><p class="tagline">Official statistics for the Republic of Aldoria</p></div>
+<div class="year-box"><label for="year-picker">Year</label><select id="year-picker"></select></div>
+</div></header>
+<nav class="topnav" aria-label="Main navigation"><ul>
+<li><a href="index.html">Home</a></li><li><a href="economy.html">Economy</a></li><li><a href="population.html" aria-current="page">Population</a></li><li><a href="labour.html">Labour</a></li><li><a href="prices.html">Prices</a></li><li><a href="health.html">Health</a></li><li><a href="education.html">Education</a></li><li><a href="regions.html">Regions</a></li><li><a href="releases.html">Releases</a></li><li><a href="methodology.html">Methodology</a></li>
+</ul></nav>
+<main class="wrap">
+<p class="kicker">Population · <span data-year-label>2025</span></p>
+<h1 style="font-size:32px">8.71 million people call Aldoria home</h1>
+<p class="lede">Aldoria's population grew by about 40,000 people a year between 2019 and 2025, from 8.42 million to 8.71 million. Northvale, home to the capital Kestrel City, holds more than a quarter of everyone in the country; the Isles of Tarn hold fewer than one in ten.</p>
+<section class="kpis" aria-label="Key figures">
+<div class="kpi hot" data-kpi="population"><div class="kpi-label">Population</div><div class="kpi-value">8.71</div><div class="kpi-unit">million people, 1 July estimate</div><div class="kpi-change">+0.5% on 2024</div></div>
+<div class="kpi"><div class="kpi-label">Largest region</div><div class="kpi-value">Northvale</div><div class="kpi-unit">2.31 million people in 2025</div><div class="kpi-change">26.5% of the whole country</div></div>
+<div class="kpi"><div class="kpi-label">Smallest region</div><div class="kpi-value">Isles of Tarn</div><div class="kpi-unit">0.80 million people in 2025</div><div class="kpi-change">9.2% of the whole country</div></div>
+</section>
+<div class="grid2">
+<section class="panel"><h2>Population, 2019–2025</h2><p class="sub">Million people at 1 July. Source: NSOA, Population Register.</p><div data-chart="line" data-series="population"></div></section>
+<section class="panel"><h2>Where people live</h2><p class="sub">Population by region, 2025. The six regions add to 8.71 million. Source: NSOA, Population Register.</p><div data-chart="regions"></div></section>
+</div>
+<section class="panel">
+<h2>Population by year</h2>
+<table class="sortable"><caption>Population at 1 July, 2019–2025</caption>
+<thead><tr><th>Year</th><th class="num">Population (million)</th><th class="num">Change on previous year (%)</th></tr></thead>
+<tbody>
+<tr><td>2019</td><td class="num">8.42</td><td class="num">—</td></tr>
+<tr><td>2020</td><td class="num">8.47</td><td class="num">0.6</td></tr>
+<tr><td>2021</td><td class="num">8.52</td><td class="num">0.6</td></tr>
+<tr><td>2022</td><td class="num">8.58</td><td class="num">0.7</td></tr>
+<tr><td>2023</td><td class="num">8.63</td><td class="num">0.6</td></tr>
+<tr><td>2024</td><td class="num">8.67</td><td class="num">0.5</td></tr>
+<tr><td>2025</td><td class="num">8.71</td><td class="num">0.5</td></tr>
+</tbody></table>
+<p>Click any column heading to sort the table. Source: NSOA, Population Register, annual estimate at 1 July.</p>
+</section>
+<p class="source-note">Source: National Statistics Office of Aldoria, Population Register. Figures for the fictional Republic of Aldoria. Next release: Population estimate, 1 January 2027, 27 January 2027.</p>
+</main>
+<footer class="site"><div class="wrap"><strong>National Statistics Office of Aldoria</strong> · 14 Ledger Square, Kestrel City · All figures describe the fictional Republic of Aldoria.</div></footer>
+</body>
+</html>
