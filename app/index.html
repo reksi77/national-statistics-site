@@ -9,7 +9,7 @@
 <script src="charts.js"></script>
 <script src="site.js"></script>
 </head>
-<body>
+<body class="home">
 <header class="masthead">
   <div class="masthead-inner">
     <div class="mark" aria-hidden="true">A</div>
@@ -36,7 +36,7 @@
 </nav>
 <main class="wrap">
   <p class="kicker">Aldoria in numbers · <span data-year-label>2025</span></p>
-  <h1 style="font-size:32px">How Aldoria is doing, in six numbers</h1>
+  <h1 style="font-size:28px">How Aldoria is doing, in six numbers</h1>
   <p class="lede">8.71 million people, an economy of 518.3 billion aldor, and unemployment at its lowest in seven years. Every figure on this page comes from the National Statistics Office of Aldoria, with its source and year printed beside it. Pick a year above to see any earlier year.</p>
 
   <section class="kpis" aria-label="Key figures">
@@ -48,13 +48,14 @@
     <div class="kpi" data-kpi="lifeExpectancy"><div class="kpi-label">Life expectancy</div><div class="kpi-value">79.6</div><div class="kpi-unit">years at birth</div><div class="kpi-change">+0.2 years on 2024</div></div>
   </section>
 
+  <section class="panel gdp-panel">
+    <h2>The economy, 2019–2025</h2>
+    <p class="sub">Gross domestic product, billion ALD. Source: NSOA, National Accounts, September 2025 release.</p>
+    <div data-chart="line" data-series="gdp"></div>
+    <p>Growth never fell below 1.5% a year across the seven years, and the fastest year was 2022 at 6.1%. <a href="economy.html">Full economy page →</a></p>
+  </section>
+
   <div class="grid2">
-    <section class="panel">
-      <h2>The economy, 2019–2025</h2>
-      <p class="sub">Gross domestic product, billion ALD. Source: NSOA, National Accounts, September 2025 release.</p>
-      <div data-chart="line" data-series="gdp"></div>
-      <p>Growth never fell below 1.5% a year across the seven years, and the fastest year was 2022 at 6.1%. <a href="economy.html">Full economy page →</a></p>
-    </section>
     <section class="panel">
       <h2>Who works where</h2>
       <p class="sub">Share of all people in work, 2025. Source: NSOA, Labour Force Survey.</p>

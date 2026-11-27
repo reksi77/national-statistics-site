@@ -125,6 +125,19 @@ footer.site .wrap { padding-top: 22px; padding-bottom: 22px; font-size: 14px; }
 footer.site a { color: #fff; }
 footer.site strong { color: #fff; }
 
+/* Home cover: one short KPI row and the GDP chart above the 800px fold,
+   so the cover screenshot shows a whole chart. Scoped to .home so no other
+   page changes. */
+.home .wrap { padding-top: 16px; }
+.home .lede { font-size: 16px; margin-bottom: 8px; }
+.home .kpis { grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 14px 0; }
+.home .kpi { padding: 8px 10px; }
+.home .kpi-label { font-size: 11px; }
+.home .kpi-value { font-size: 23px; }
+.home .kpi-unit, .home .kpi-change { font-size: 11px; }
+.home .gdp-panel { margin: 14px 0; }
+.home .gdp-panel [data-chart] { max-width: 600px; }
+
 /* Phone layout. */
 @media (max-width: 760px) {
   .kpis { grid-template-columns: 1fr 1fr; }
